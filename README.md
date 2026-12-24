@@ -1,16 +1,50 @@
-## Hi there 👋
+# FoodGo – Requirements Management System
 
-<!--
-**dtc245200439-stack/dtc245200439-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 1. Thông tin dự án
+- **Tên dự án:** FoodGo
+- **Mô tả:** Hệ thống đặt đồ ăn trực tuyến.
+- **Mục tiêu:** Kết nối khách hàng, nhà hàng và nhân viên giao hàng thông qua nền tảng trực tuyến.
+- **Công cụ quản lý:** GitHub Issues & Projects.
 
-Here are some ideas to get you started:
+## 2. Cấu trúc quản lý yêu cầu
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hệ thống sử dụng mô hình phân rã yêu cầu:
+
+- **NEED:** Nhu cầu nghiệp vụ.
+- **FEAT:** Tính năng hệ thống.
+- **UC:** Ca sử dụng.
+- **SUPL:** Yêu cầu phi chức năng.
+
+Quan hệ truy vết:
+
+NEED → FEAT → UC → SUPL
+
+## 3. Phân loại yêu cầu
+- Feature Request: Tính năng mới.
+- User Story: Ca sử dụng.
+- Bug Report: Báo cáo lỗi.
+- Non-functional: Yêu cầu phi chức năng.
+
+## 4. Quản lý trạng thái
+- Backlog
+- In Analysis
+- In Progress
+- In Review
+- Done
+
+## 5. Ưu tiên
+- P0 – Critical
+- P1 – High
+- P2 – Medium
+- P3 – Low
+
+## 6. Traceability
+Các yêu cầu được liên kết thông qua GitHub Issues, task list và Issue References.
+
+## 7. Công cụ tự động hóa
+- GitHub Projects Automation.
+- GitHub Actions.
+- Workflow kiểm tra Traceability.
+
+## 8. Mục tiêu
+Đảm bảo các yêu cầu được ghi nhận, phân loại, ưu tiên, theo dõi và truy vết xuyên suốt vòng đời phát triển phần mềm.
